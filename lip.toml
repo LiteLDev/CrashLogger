@@ -15,6 +15,9 @@ tags = ["utility"]
 side = "server"
 platform = "win-x64"
 
+[variants."".deps]
+"@library" = "*"
+
 [[variants."".assets]]
 type = "zip"
 urls = ["https://{{id}}/releases/download/v{{version}}/CrashLogger-windows-x64.zip"]
@@ -23,6 +26,9 @@ place = [{ src = "CrashLogger.exe", dest = "mods/LeviLamina/CrashLogger.exe" }]
 [[variants.""]]
 side = "client"
 platform = "win-x64"
+
+[variants."".deps]
+"@library" = "*"
 
 [[variants."".assets]]
 type = "zip"
